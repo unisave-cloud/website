@@ -7,6 +7,10 @@ const tags = [
     title: "Markdown Test"
   },
   {
+    id: "announcement",
+    title: "Announcement"
+  },
+  {
     id: "http",
     title: "HTTP"
   },
